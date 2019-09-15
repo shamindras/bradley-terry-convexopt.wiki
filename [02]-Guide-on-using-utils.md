@@ -43,7 +43,7 @@ newton_l2_sq(data, l_penalty=1, beta_init=None, verbose=False,
              max_iter=1000, ths=1e-12, step_init=1, max_back=200, a=0.01, b=0.3)
 ```
 
-Both functions take additional keyword arguments used in backtracking line search: `max_back`, `a`, and `b`. If you do not want to use this feature, you can simply set `max_back = 0` and set `step_init` to be your choice of step size.
+Both functions take additional keyword arguments used in backtracking line search: `max_back`, `a`, and `b`. (See Section 8.2.1 in appendices of our paper or other optimization literature for backtracking line search.) If you do not want to use this feature, you can simply set `max_back = 0` and set `step_init` to be your choice of step size.
 
 In our paper, `newton_l2_sq` was mostly used for its superiority in computational efficiency. We only used `pgd_l2_sq` in getting vanilla Bradley-Terry results.
 
@@ -69,10 +69,28 @@ admm_l1(data, l_penalty, beta_init=None, verbose=False,
 ```
 
 `admm_l2` and `admm_l1` takes two additional keyword arguments `eta` and `return_b_obj`.
-* `eta` takes a value for <img src="http://latex.codecogs.com/svg.latex?\eta" border="0" height="15"/> used in updates in ADMM scheme.
-* If `return_b_obj = True`, these functions also outputs a traceback for objective functions in updates of <img src="http://latex.codecogs.com/svg.latex?\bm{beta}" border="0" height="15"/>:
+* `eta` takes a value for <img src="http://latex.codecogs.com/svg.latex?\eta" border="0" height="15"/> used in updates in ADMM scheme. (See Section 4.2 in our paper and other optimization literatures for <img src="http://latex.codecogs.com/svg.latex?\eta" border="0" height="15"/>'s role in ADMM.)
+* If `return_b_obj = True`, these functions also outputs a traceback for objective functions in updates of <img src="http://latex.codecogs.com/svg.latex?\bm{\beta}" border="0" height="15"/>:
 ```python
 objective_rec, objective_b_l2, beta = admm_lx(dtaa, l_penalty, return_b_obj=True)
 ```
 
 ## Leave-one-out Cross-validation (LOOCV)
+
+To impose a smoothness constraint on parameter <img src="http://latex.codecogs.com/svg.latex?\bm{\beta}" border="0" height="15"/>, we should give a choice of smoothness penalty parameter <img src="http://latex.codecogs.com/svg.latex?\lambda" border="0" height="15"/>. You can give this based on domain knowledge and heuristics. (You can refer Section 5.1 in our paper for a suggested heuristic.) On the other hand, we recommend a data-driven approach, LOOCV which performs provably successful prediction and generates reproducible analyses.
+
+`python/cv_utils.py` provides a concise interface on performing stochastic LOOCV for a data-driven choice of <img src="http://latex.codecogs.com/svg.latex?\lambda" border="0" height="15"/>. Using `loocv` function, you can obtain cross-validated <img src="http://latex.codecogs.com/svg.latex?\lambda" border="0" height="15"/> and the corresponding estimate with any choice of penalty terms and optimizing functions in one line command:
+
+```python
+lambda_cv, nll_lambdas, beta_cv = loocv(data, lambdas_smooth, opt_fn)
+```
+* `lambda_cv` is our chosen <img src="http://latex.codecogs.com/svg.latex?\lambda" border="0" height="15"/>.
+* `nll_lambdas` is a 1-dimensional array of losses in predictive performances <img src="http://latex.codecogs.com/svg.latex?\hat{nll}_\lambda" border="0" height="15"/> of candidate <img src="http://latex.codecogs.com/svg.latex?\lambda" border="0" height="15"/>'s given as `lambdas_smooth`.
+* `beta_cv` is our cross-validated estimate
+
+`loocv` is designed for stochastic LOOCV in general setting of time-varying Bradley-Terry model fitting. If `opt_fn` is given to take `data` and `l_penalty` to fit the model, `loocv` chooses cross-validated <img src="http://latex.codecogs.com/svg.latex?\lambda" border="0" height="15"/> no matter which penalty function `opt_fn` optimizes with. (Even if it is not among <img src="http://latex.codecogs.com/svg.latex?\ell_2^2" border="0" height="15"/>, <img src="http://latex.codecogs.com/svg.latex?\ell_2" border="0" height="15"/>, and <img src="http://latex.codecogs.com/svg.latex?\ell_1" border="0" height="15"/>)
+
+`loocv` takes additional keyword arguments:
+* `num_loocv`: the number of randomly sampled held-out comparison
+* `get_estimate`: If `True`, the estimate for each candidate <img src="http://latex.codecogs.com/svg.latex?\lambda" border="0" height="15"/> is found and used as an initial value for the following LOOCV procedures.
+* `**kwargs`: reserved for keyword arguments in `opt_fn`
