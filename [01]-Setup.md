@@ -1,6 +1,9 @@
-## `Git`/`Github`
+## `Git` Setup
 
-Clone this repo through github i.e. `git clone https://github.com/shamindras/bradley-terry-convexopt.git`
+Clone this repo through github:
+```bash
+git clone https://github.com/shamindras/bradley-terry-convexopt.git
+```
 
 ## `Python` Setup
 
