@@ -1,7 +1,5 @@
 # Git-Github - Contributing Workflow
 
-1. **First time only** Clone this repo through github i.e. `git clone git@github.com:shamindras/cmu_robustness_rg.git`
-
 With the one-off setup complete we are ready to start coding! The main rule to remember is:
 
 *Never commit/ merge new code **directly to master**!*
