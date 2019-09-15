@@ -48,6 +48,4 @@ git rebase master # sync branch with upstream master
 
 The following members are core contributors to this repo
 
-* Heejong Bong (HB)
-* Wanshan Li (WL)
-* Shamindra Shrotriya (SS)
+* Anonymous Reviewers
