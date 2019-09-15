@@ -1,6 +1,6 @@
-# `Git`/`Github` - First time setup
+# `Git`/`Github` - **First time only**
 
-1. **First time only** Clone this repo through github i.e. `git clone https://github.com/shamindras/bradley-terry-convexopt.git`
+Clone this repo through github i.e. `git clone https://github.com/shamindras/bradley-terry-convexopt.git`
 
 # Basic Setup & Installation
 
