@@ -1,8 +1,6 @@
-# `Git`/`Github` - **First time only**
+## `Git`/`Github`
 
 Clone this repo through github i.e. `git clone https://github.com/shamindras/bradley-terry-convexopt.git`
-
-# Basic Setup & Installation
 
 ## `Python` Setup
 
