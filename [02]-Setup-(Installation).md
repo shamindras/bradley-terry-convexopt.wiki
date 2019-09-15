@@ -19,7 +19,6 @@ make conda_all
 Or to install them **individually** you can run the following commands separately
 
 ```bash
-make conda_prod0
 make conda_prod1
 ```
 
@@ -28,15 +27,13 @@ To confirm that the conda environments have installed correctly you can run the 
 conda info -e
 ```
 
-You should now see the 3 installed environments listed as required `sklearndev0`, `sklearndev1`, `sklearndev2` and `sklearnprod0`, `sklearnprod1`. 
+You should now see the single installed `conda` environment listed as required `sklearnprod1`. 
 
-To **activate** the conda environments simply use conda as usual i.e. `source activate sklearndev2`
+To **activate** the conda environments simply use conda as usual i.e. `source activate sklearnprod1`
 
 ### Quick info on each of the conda environments
 
-`sklearnprod0`: This contains the latest conda **production** `scikit-learn` build and is useful for current production testing of `sklearn`
-
-`sklearnprod1`: This contains the latest conda **production** `scikit-learn` build including `jupyter lab` which is important for our prototyping
+`sklearnprod1`: This contains the latest conda **production** build including `jupyter lab` which is important for our prototyping
 
 ## `R` Setup
 
@@ -48,4 +45,5 @@ the following command in an `R` session:
 ``` R
 req_pkgs <- c("devtools", "tidyverse", "janitor", "here", "rvest", "xml2")
 install.packages(pkgs = req_pkgs)
+devtools::install_github("ryurko/nflWAR") # nflWAR data package
 ```
