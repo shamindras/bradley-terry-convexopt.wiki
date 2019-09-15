@@ -46,6 +46,6 @@ In order to run the `R` code we recommend using the
 You can the install the required packages as follows by running
 the following command in an `R` session:
 ``` R
-req_pkgs <- c("tidyverse", "janitor", "here", "rvest", "xml2")
+req_pkgs <- c("devtools", "tidyverse", "janitor", "here", "rvest", "xml2")
 install.packages(pkgs = req_pkgs)
 ```
