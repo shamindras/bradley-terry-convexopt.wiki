@@ -5,9 +5,7 @@ This repo stores the notes/ experiments and paper for
 the paper titled ""
 
 The paper can be found here and is co-authored by
-  - Heejong Bong (HB)
-  - Wanshan Li (WL)
-  - Shamindra Shrotriya (SS).
+  - Anonymous Authors
 
 
 
