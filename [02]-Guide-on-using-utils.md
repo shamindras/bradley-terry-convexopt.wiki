@@ -33,14 +33,12 @@ In following subsections, we list optimizing functions for each of <img src="htt
 
 ### <img src="http://latex.codecogs.com/svg.latex?\ell_2^2" border="0" height="20"/>-penalty
 
-We can proximal gradient descent(PGD) or Newton's method to solve time-varying Bradley-Terry model with <img src="http://latex.codecogs.com/svg.latex?\ell_2^2" border="0" height="15"/>-penalty:
+We implemented proximal gradient descent(PGD) or Newton's method for time-varying Bradley-Terry model with <img src="http://latex.codecogs.com/svg.latex?\ell_2^2" border="0" height="15"/>-penalty:
 
 ```python
 pgd_l2_sq(data, l_penalty, beta_init=None, verbose=False,
           max_iter=1000, ths=1e-12, step_init=0.5, max_back=200, a=0.2, b=0.5)
-```
 
-```python
 newton_l2_sq(data, l_penalty=1, beta_init=None, verbose=False,
              max_iter=1000, ths=1e-12, step_init=1, max_back=200, a=0.01, b=0.3)
 ```
@@ -49,8 +47,32 @@ Both functions take additional keyword arguments used in backtracking line searc
 
 In our paper, `newton_l2_sq` was mostly used for its superiority in computational efficiency. We only used `pgd_l2_sq` in getting vanilla Bradley-Terry results.
 
-### <img src="http://latex.codecogs.com/svg.latex?\ell_2" border="0" height="20"/>-penalty
+### <img src="http://latex.codecogs.com/svg.latex?\ell_2" border="0" height="20"/> or <img src="http://latex.codecogs.com/svg.latex?\ell_1" border="0" height="20"/>-penalty
 
-### <img src="http://latex.codecogs.com/svg.latex?\ell_1" border="0" height="20"/>-penalty
+We implemented gradient descent(GD) or alternating direction method of multipliers(ADMM) for time-varying Bradley-Terry model with <img src="http://latex.codecogs.com/svg.latex?\ell_2" border="0" height="15"/> or <img src="http://latex.codecogs.com/svg.latex?\ell_1" border="0" height="15"/>-penalty:
+
+``` python
+gd_l2(data, l_penalty, beta_init=None, verbose=False,
+      max_iter=1000, ths=1e-12, step_init=1, max_back=200, a=0.01, b=0.3)
+
+gd_l1(data, l_penalty, beta_init=None, verbose=False
+      max_iter=50000, ths=1e-12, step_size=0.05)
+```
+`gd_l2` features backtracking line search and takes inputs `max_back`, `a`, and `b`. On the other hand, `gd_l1` is implemented only with vanilla gradient descent because of <img src="http://latex.codecogs.com/svg.latex?\ell_1" border="0" height="15"/>-penalty's shape.
+
+```python
+admm_l2(data, l_penalty, beta_init=None, verbose=False, 
+        max_iter=1000, ths=1e-12, eta=20, step_init=1, max_back=200, a=0.01, b=0.3, return_b_obj=False)
+
+admm_l1(data, l_penalty, beta_init=None, verbose=False, 
+        max_iter=1000, ths=1e-12, eta=20, step_init=1, max_back=200, a=0.01, b=0.3, return_b_obj=False)
+```
+
+`admm_l2` and `admm_l1` takes two additional keyword arguments `eta` and `return_b_obj`.
+* `eta` takes a value for <img src="http://latex.codecogs.com/svg.latex?\eta" border="0" height="15"/> used in updates in ADMM scheme.
+* If `return_b_obj = True`, these functions also outputs a traceback for objective functions in updates of <img src="http://latex.codecogs.com/svg.latex?\bm{beta}" border="0" height="15"/>:
+```python
+objective_rec, objective_b_l2, beta = admm_lx(dtaa, l_penalty, return_b_obj=True)
+```
 
 ## Leave-one-out Cross-validation (LOOCV)
