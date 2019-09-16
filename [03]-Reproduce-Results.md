@@ -1,7 +1,9 @@
 # Synthetic Simulation Analysis
 
 You can follow [`anlaysis/synthetic_data_analysis.ipynb`](https://github.com/shamindras/bradley-terry-convexopt/blob/master/analysis/synthetic_data_analysis.ipynb) to reproduce our works in synthetic simulation analysis
-to replicate Figure 1 in section 6.2 of [our paper](https://github.com/shamindras/bradley-terry-convexopt/blob/master/report/bttv_20190915_cmsac.pdf).
+to replicate Figure 1 (block `[22]`) and Figure 2 in section 6.2 of [our paper](https://github.com/shamindras/bradley-terry-convexopt/blob/master/report/bttv_20190915_cmsac.pdf).
+
+Block `[22]` generates Figure 1 and block `[21]` generates Figure 2. 
 
 ### Generating Simulation Data
 
@@ -26,6 +28,10 @@ In block `[8]`, we use `pgd_l2_sq` with `l_penalty=0` to run separate Bradley-Te
 In block `[10]`, we use `cv_utils.loocv` to cross-validate on smoothness penalty parameter <img src="http://latex.codecogs.com/svg.latex?\lambda" border="0" height="15"/> and get a cross-validated estimate `beta_l2sq_cv`.
 
 In block `[12]`, we get a plot of cross-validation loss versus <img src="http://latex.codecogs.com/svg.latex?\lambda" border="0" height="15"/>.
+
+### Fitting simulation data with <img src="http://latex.codecogs.com/svg.latex?\ell_2 and \ell_1" border="0" height="20"/>-penalty.
+
+In block `[13]` and `[14]`, we fit our model with <img src="http://latex.codecogs.com/svg.latex?\ell_2 and \ell_1" border="0" height="20"/>-penalty by setting a specific value of <img src="http://latex.codecogs.com/svg.latex?\lambda" border="0" height="15"/>. One can uncomment the code in the two blocks to run LOOCV.
 
 # Analysis on NFL data
 
