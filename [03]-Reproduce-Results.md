@@ -7,6 +7,8 @@ Block `[22]` generates Figure 1 and block `[21]` generates Figure 2.
 
 ### Generating Simulation Data
 
+<details>
+  <summary>Details</summary>
 `python/gen_simulation_dat.py` provides a package for generating simulation data. In block `[3]`, we use functions `beta_gaussian_process` and `get_game_matrix_list` to generate toy example with `N` objects and `T` time points for a sanity check on time-varying Bradley-Terry model. `beta_gaussian_process` samples ground-true parameter `beta_gp` from a Gaussian process, and then `get_game_matrix_list` simulates `tn` comparisons between each pair of objects 
 
 ```python
@@ -32,6 +34,8 @@ In block `[12]`, we get a plot of cross-validation loss versus <img src="http://
 ### Fitting simulation data with <img src="http://latex.codecogs.com/svg.latex?\ell_2/\ell_1" border="0" height="20"/>-penalty.
 
 In block `[13]` and `[14]`, we fit our model with <img src="http://latex.codecogs.com/svg.latex?\ell_2 / \ell_1" border="0" height="20"/>-penalty by setting a specific value of <img src="http://latex.codecogs.com/svg.latex?\lambda" border="0" height="15"/>. One can uncomment the code in the two blocks to run LOOCV.
+  
+</details>
 
 # Analysis on NFL data
 
