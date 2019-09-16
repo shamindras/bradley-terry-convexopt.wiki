@@ -9,13 +9,10 @@ Block `[22]` generates Figure 1 and block `[21]` generates Figure 2.
 
 <details>
   <summary>Details</summary>
-`python/gen_simulation_dat.py` provides a package for generating simulation data. In block `[3]`, we use functions `beta_gaussian_process` and `get_game_matrix_list` to generate toy example with `N` objects and `T` time points for a sanity check on time-varying Bradley-Terry model. `beta_gaussian_process` samples ground-true parameter `beta_gp` from a Gaussian process, and then `get_game_matrix_list` simulates `tn` comparisons between each pair of objects 
 
-```python
-beta_gp = beta_gaussian_process(N, T, mu_parameters=[0,1], cov_parameters=[alpha,r], 
-                                mu_type='constant', cov_type='toeplitz')
-game_matrix_list = get_game_matrix_list(N, T, tn, beta_gp)
-```
+`python/gen_simulation_dat.py` provides a package for generating simulation data. 
+
+In block `[3]`, we use functions `beta_gaussian_process` and `get_game_matrix_list` to generate toy example with `N` objects and `T` time points for a sanity check on time-varying Bradley-Terry model. `beta_gaussian_process` samples ground-true parameter `beta_gp` from a Gaussian process, and then `get_game_matrix_list` simulates `tn` comparisons between each pair of objects 
 
 ### Analysis with Traditional Methods
 
