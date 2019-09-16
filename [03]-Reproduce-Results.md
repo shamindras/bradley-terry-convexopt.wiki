@@ -1,6 +1,6 @@
 # Synthetic Simulation Analysis
 
-You can follow `anlaysis/synthetic_data_analysis.ipynb` to reproduce our works in synthetic simulation analysis
+You can follow [`anlaysis/synthetic_data_analysis.ipynb`](https://github.com/shamindras/bradley-terry-convexopt/blob/master/analysis/synthetic_data_analysis.ipynb) to reproduce our works in synthetic simulation analysis
 to replicate Figure 1 in section 6.2 of [our paper](https://github.com/shamindras/bradley-terry-convexopt/blob/master/report/bttv_20190915_cmsac.pdf).
 
 ### Generating Simulation Data
@@ -36,5 +36,5 @@ We can download the **nflWAR data** by simply running
 make get_nfl_filt_data
 ```
 
-You then can follow `anlaysis/analysis_nfl.ipynb` to reproduce our works in synthetic simulation analysis
+You then can follow [`anlaysis/analysis_nfl.ipynb`](https://github.com/shamindras/bradley-terry-convexopt/blob/master/analysis/analysis_nfl.ipynb) to reproduce our works in synthetic simulation analysis
 to replicate Table 1 in section 7 of [our paper](https://github.com/shamindras/bradley-terry-convexopt/blob/master/report/bttv_20190915_cmsac.pdf).
