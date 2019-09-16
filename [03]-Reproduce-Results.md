@@ -29,9 +29,9 @@ In block `[10]`, we use `cv_utils.loocv` to cross-validate on smoothness penalty
 
 In block `[12]`, we get a plot of cross-validation loss versus <img src="http://latex.codecogs.com/svg.latex?\lambda" border="0" height="15"/>.
 
-### Fitting simulation data with <img src="http://latex.codecogs.com/svg.latex?\ell_2 and \ell_1" border="0" height="20"/>-penalty.
+### Fitting simulation data with <img src="http://latex.codecogs.com/svg.latex?\ell_2/\ell_1" border="0" height="20"/>-penalty.
 
-In block `[13]` and `[14]`, we fit our model with <img src="http://latex.codecogs.com/svg.latex?\ell_2 and \ell_1" border="0" height="20"/>-penalty by setting a specific value of <img src="http://latex.codecogs.com/svg.latex?\lambda" border="0" height="15"/>. One can uncomment the code in the two blocks to run LOOCV.
+In block `[13]` and `[14]`, we fit our model with <img src="http://latex.codecogs.com/svg.latex?\ell_2 / \ell_1" border="0" height="20"/>-penalty by setting a specific value of <img src="http://latex.codecogs.com/svg.latex?\lambda" border="0" height="15"/>. One can uncomment the code in the two blocks to run LOOCV.
 
 # Analysis on NFL data
 
