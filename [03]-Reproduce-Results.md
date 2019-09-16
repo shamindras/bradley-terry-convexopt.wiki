@@ -1,7 +1,7 @@
 # Synthetic Simulation Analysis
 
 You can follow [`anlaysis/synthetic_data_analysis.ipynb`](https://github.com/shamindras/bradley-terry-convexopt/blob/master/analysis/synthetic_data_analysis.ipynb) to reproduce our works in synthetic simulation analysis
-to replicate Figure 1 (block `[22]`) and Figure 2 in section 6.2 of [our paper](https://github.com/shamindras/bradley-terry-convexopt/blob/master/report/bttv_20190915_cmsac.pdf).
+to replicate Figure 1 and Figure 2 in section 6.2 of [our paper](https://github.com/shamindras/bradley-terry-convexopt/blob/master/report/bttv_20190915_cmsac.pdf).
 
 Block `[22]` generates Figure 1 and block `[21]` generates Figure 2. 
 
