@@ -29,6 +29,9 @@ In block `[12]`, we get a plot of cross-validation loss versus <img src="http://
 
 # Analysis on NFL data
 
+You then can follow [`anlaysis/analysis_nfl.ipynb`](https://github.com/shamindras/bradley-terry-convexopt/blob/master/analysis/analysis_nfl.ipynb) to reproduce our works in synthetic simulation analysis
+to replicate Table 1 in section 7 of [our paper](https://github.com/shamindras/bradley-terry-convexopt/blob/master/report/bttv_20190915_cmsac.pdf).
+
 ### Download the nflWAR data
 We can download the **nflWAR data** by simply running
 
@@ -36,5 +39,3 @@ We can download the **nflWAR data** by simply running
 make get_nfl_filt_data
 ```
 
-You then can follow [`anlaysis/analysis_nfl.ipynb`](https://github.com/shamindras/bradley-terry-convexopt/blob/master/analysis/analysis_nfl.ipynb) to reproduce our works in synthetic simulation analysis
-to replicate Table 1 in section 7 of [our paper](https://github.com/shamindras/bradley-terry-convexopt/blob/master/report/bttv_20190915_cmsac.pdf).
