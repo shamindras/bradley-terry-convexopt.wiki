@@ -1,6 +1,7 @@
 ## Synthetic Simulation Analysis
 
-You can follow `anlaysis/synthetic_data_analysis.ipynb` to follow our works in synthetic simulation analysis.
+You can follow `anlaysis/synthetic_data_analysis.ipynb` to follow our works in synthetic simulation analysis
+to replicate Figure 1 in section 6.2 of [our paper](https://github.com/shamindras/bradley-terry-convexopt/blob/master/report/bttv_20190915_cmsac.pdf).
 
 ### Generating Simulation Data
 
