@@ -1,4 +1,4 @@
-# Synthetic Simulation Analysis
+## Synthetic Simulation Analysis
 
 You can follow [`anlaysis/synthetic_data_analysis.ipynb`](https://github.com/shamindras/bradley-terry-convexopt/blob/master/analysis/synthetic_data_analysis.ipynb) to reproduce our works in synthetic simulation analysis
 to replicate Figure 1 and Figure 2 in section 6.2 of [our paper](https://github.com/shamindras/bradley-terry-convexopt/blob/master/report/bttv_20190915_cmsac.pdf).
@@ -34,12 +34,7 @@ In block `[13]` and `[14]`, we fit our model with <img src="http://latex.codecog
   
 </details>
 
-# Analysis on NFL data
-
-You can follow [`anlaysis/analysis_nfl.ipynb`](https://github.com/shamindras/bradley-terry-convexopt/blob/master/analysis/analysis_nfl.ipynb) to reproduce our works in synthetic simulation analysis
-to replicate Table 1 in section 7 of [our paper](https://github.com/shamindras/bradley-terry-convexopt/blob/master/report/bttv_20190915_cmsac.pdf).
-
-Block `[146]` generates Table 1 and Block `[9]` gets average differences from ELO to our model for 2009-2015 seasons.
+## Analysis on NFL data
 
 ### Download the nflWAR data
 We can download the **nflWAR data** by simply running
@@ -47,4 +42,13 @@ We can download the **nflWAR data** by simply running
 ``` bash
 make get_nfl_filt_data
 ```
+
+### Reproduce Results
+
+You can follow [`anlaysis/analysis_nfl.ipynb`](https://github.com/shamindras/bradley-terry-convexopt/blob/master/analysis/analysis_nfl.ipynb) to reproduce our works in synthetic simulation analysis
+to replicate Table 1 in section 7 of [our paper](https://github.com/shamindras/bradley-terry-convexopt/blob/master/report/bttv_20190915_cmsac.pdf).
+
+Block `[146]` generates Table 1 and Block `[9]` gets average differences from ELO to our model for 2009-2015 seasons.
+
+
 
