@@ -1,4 +1,4 @@
-## Synthetic Simulation Analysis
+# Synthetic Simulation Analysis
 
 You can follow `anlaysis/synthetic_data_analysis.ipynb` to follow our works in synthetic simulation analysis
 to replicate Figure 1 in section 6.2 of [our paper](https://github.com/shamindras/bradley-terry-convexopt/blob/master/report/bttv_20190915_cmsac.pdf).
@@ -27,7 +27,7 @@ In block `[10]`, we use `cv_utils.loocv` to cross-validate on smoothness penalty
 
 In block `[12]`, we get a plot of cross-validation loss versus <img src="http://latex.codecogs.com/svg.latex?\lambda" border="0" height="15"/>.
 
-## Analysis on NFL data
+# Analysis on NFL data
 
 ### Download the nflWAR data
 We can download the **nflWAR data** by simply running
@@ -35,3 +35,4 @@ We can download the **nflWAR data** by simply running
 ``` bash
 make get_nfl_filt_data
 ```
+
