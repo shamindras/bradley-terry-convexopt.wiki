@@ -5,10 +5,10 @@ to replicate Figure 1 and Figure 2 in section 6.2 of [our paper](https://github.
 
 Block `[22]` generates Figure 1 and block `[21]` generates Figure 2. 
 
-### Generating Simulation Data
-
 <details>
   <summary>Details</summary>
+
+### Generating Simulation Data
 
 `python/gen_simulation_dat.py` provides a package for generating simulation data. 
 
@@ -36,8 +36,10 @@ In block `[13]` and `[14]`, we fit our model with <img src="http://latex.codecog
 
 # Analysis on NFL data
 
-You then can follow [`anlaysis/analysis_nfl.ipynb`](https://github.com/shamindras/bradley-terry-convexopt/blob/master/analysis/analysis_nfl.ipynb) to reproduce our works in synthetic simulation analysis
+You can follow [`anlaysis/analysis_nfl.ipynb`](https://github.com/shamindras/bradley-terry-convexopt/blob/master/analysis/analysis_nfl.ipynb) to reproduce our works in synthetic simulation analysis
 to replicate Table 1 in section 7 of [our paper](https://github.com/shamindras/bradley-terry-convexopt/blob/master/report/bttv_20190915_cmsac.pdf).
+
+Block `[146]` generates Table 1 and Block `[9]` gets average differences from ELO to our model for 2009-2015 seasons.
 
 ### Download the nflWAR data
 We can download the **nflWAR data** by simply running
