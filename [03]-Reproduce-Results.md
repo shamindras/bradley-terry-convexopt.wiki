@@ -48,7 +48,7 @@ make get_nfl_filt_data
 You can follow [`anlaysis/analysis_nfl.ipynb`](https://github.com/shamindras/bradley-terry-convexopt/blob/master/analysis/analysis_nfl.ipynb) to reproduce our works in synthetic simulation analysis
 to replicate Table 1 in section 7 of [our paper](https://github.com/shamindras/bradley-terry-convexopt/blob/master/report/bttv_20190915_cmsac.pdf).
 
-Block `[146]` generates Table 1 and Block `[9]` gets average differences from ELO to our model for 2009-2015 seasons.
+Block `[12]` generates Table 1 and Block `[16]` gets average differences from ELO to our model for 2009-2015 seasons.
 
 
 
